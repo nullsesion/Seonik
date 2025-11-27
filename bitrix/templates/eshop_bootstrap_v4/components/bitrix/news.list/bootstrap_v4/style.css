@@ -189,3 +189,5 @@
 .news-list-icon-user { background-image: url(images/user.svg); }
 
 .news-list-icon-comments { background-image: url(images/comments.svg); }
+
+.news-list-more__btn.btn.btn-primary.btn-sm { color: red; }
