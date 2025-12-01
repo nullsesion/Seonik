@@ -122,7 +122,7 @@ use Bitrix\Main\Localization\Loc;
 <? else: ?>
 	</span>
 <? endif; ?>
-	<h2 class="product-item-title">
+	<h3 class="product-item-title">
 		<? if ($itemHasDetailUrl): ?>
 		<a href="<?=$item['DETAIL_PAGE_URL']?>" title="<?=$productTitle?>">
 			<? endif; ?>
@@ -130,7 +130,7 @@ use Bitrix\Main\Localization\Loc;
 			<? if ($itemHasDetailUrl): ?>
 		</a>
 	<? endif; ?>
-	</h2>
+	</h3>
 	<?
 	if (!empty($arParams['PRODUCT_BLOCKS_ORDER']))
 	{
